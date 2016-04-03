@@ -12,7 +12,7 @@ Examples
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.Base64;
-var result:ByteArray = Base64.decode( 'ZWFzdXJlLg==' );
+var result:ByteArray = Base64.decode( bytes );
 ```
 ###### Async
 ```actionscript
