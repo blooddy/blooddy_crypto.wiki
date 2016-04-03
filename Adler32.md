@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
 Name | `final class Adler32`
-Inheritance| `Adler32` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `Adler32` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
@@ -55,5 +55,5 @@ Events
 --------------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEvent]] | Dispatched when fault.
