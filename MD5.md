@@ -1,11 +1,10 @@
+Encodes and decodes binary data using [MD5](http://en.wikipedia.org/wiki/Md5) (Message Digest) algorithm.
+
 Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
 Class | `MD5`
 Inheritance| `MD5` → `Process` → `EventDispatcher` → `Object`
-
-
-Encodes and decodes binary data using [MD5](http://en.wikipedia.org/wiki/Md5) (Message Digest) algorithm.
 
 Examples
 --------
