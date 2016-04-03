@@ -18,3 +18,6 @@ Image
 Serialization
 -------------
 * [[JSON]]
+
+___
+* [[Base64]]
