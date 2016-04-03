@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
 Name | `final class MD5`
-Inheritance| `MD5` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `MD5` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
@@ -57,5 +57,5 @@ Events
 --------------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEvent]] | Dispatched when fault.
