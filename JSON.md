@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto.serialization`
 Name | `final class JSON`
-Inheritance| `JSON` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `JSON` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
@@ -55,5 +55,5 @@ Events
 --------------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEvent]] | Dispatched when fault.
