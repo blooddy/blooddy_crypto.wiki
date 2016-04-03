@@ -1,3 +1,6 @@
+* [[Base64]]
+___
+
 Hashsum
 -------
 * [[MD5]]
@@ -18,6 +21,3 @@ Image
 Serialization
 -------------
 * [[JSON]]
-
-___
-* [[Base64]]
