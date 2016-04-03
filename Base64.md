@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
 Name | `final class Base64`
-Inheritance| `Base64` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `Base64` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
@@ -56,5 +56,5 @@ Events
 --------------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEvent]] | Dispatched when fault.
