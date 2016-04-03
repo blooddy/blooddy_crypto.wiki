@@ -19,7 +19,7 @@ var result:uint = CRC32.hash( 'text' );
 import by.blooddy.crypto.CRC32;
 import by.blooddy.crypto.events.ProcessEvent;
 
-var crc32:CRC32= new CRC32();
+var crc32:CRC32 = new CRC32();
 crc32.hash( 'text' );
 crc32.addEventListener( ProcessEvent.COMPLETE, function(event:ProcessEvent):void {
 	var result:uint = event.data;
