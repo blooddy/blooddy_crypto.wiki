@@ -3,7 +3,7 @@ Encodes and decodes binary data using [MD5](http://en.wikipedia.org/wiki/Md5) (M
 Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
-Class | `MD5`
+Name | `final class MD5`
 Inheritance| `MD5` → `Process` → `EventDispatcher` → `Object`
 
 Examples
