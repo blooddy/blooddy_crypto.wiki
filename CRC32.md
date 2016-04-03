@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
 Name | `final class CRC32`
-Inheritance| `CRC32` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `CRC32` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
@@ -55,5 +55,5 @@ Events
 --------------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEvent]] | Dispatched when fault.
