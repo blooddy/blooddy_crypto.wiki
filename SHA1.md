@@ -22,11 +22,11 @@ import by.blooddy.crypto.events.ProcessEvent;
 var sha1:SHA1= new SHA1();
 sha1.hash( 'text' );
 sha1.addEventListener( ProcessEvent.COMPLETE, function(event:ProcessEvent):void {
-  var result:String = event.data;
-  trace( result ); // async result
+	var result:String = event.data;
+	trace( result ); // async result
 } );
 sha1.addEventListener( ProcessEvent.ERROR, function(event:ProcessEvent):void {
-  var error:Error = event.data;
+	var error:Error = event.data;
 	trace( error ); // async error
 } );
 ```
