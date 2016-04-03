@@ -48,7 +48,6 @@ Methods
 Name | Description
 :--- | :---
 `encode(image:BitmapData, quality:uint=60):ByteArray` | Asynchronously creates a JPEG image from the specified `BitmapData`. Dispatched sequence of bytes in `ProcessEvent`.
-
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, quality:uint=60):ByteArray` | Asynchronously creates a JPEG image from the specified `ByteArray`. Dispatched sequence of bytes in `ProcessEvent`.
 
 Events
