@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
 Name | `abstract class SHA2`
-Inheritance| `SHA2` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `SHA2` → [[Process]] → `EventDispatcher` → `Object`
 
 Methods
 --------------
@@ -18,5 +18,5 @@ Events
 --------------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEvent]] | Dispatched when fault.
