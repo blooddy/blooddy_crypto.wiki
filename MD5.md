@@ -22,11 +22,11 @@ import by.blooddy.crypto.events.ProcessEvent;
 var md5:MD5 = new MD5();
 md5.hash( 'text' );
 md5.addEventListener( ProcessEvent.COMPLETE, function(event:ProcessEvent):void {
-  var result:String = event.data;
-  trace( result ); // async result
+	var result:String = event.data;
+	trace( result ); // async result
 } );
 md5.addEventListener( ProcessEvent.ERROR, function(event:ProcessEvent):void {
-  var error:Error = event.data;
+	var error:Error = event.data;
 	trace( error ); // async error
 } );
 ```
