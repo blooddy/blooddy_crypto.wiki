@@ -43,7 +43,7 @@ Constructor
 --------------
 Name | Description
 :--- | :---
-`function MD5()` | Creates a MD5 object.
+`function SHA1()` | Creates a `SHA1` object.
 
 Methods
 --------------
