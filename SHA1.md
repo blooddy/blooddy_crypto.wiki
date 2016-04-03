@@ -11,8 +11,8 @@ Examples
 
 ###### Sync
 ```actionscript
-import by.blooddy.crypto.MD5;
-var result:String = MD5.hash( 'text' );
+import by.blooddy.crypto.SHA1;
+var result:String = SHA1.hash( 'text' );
 ```
 ###### Async
 ```actionscript
