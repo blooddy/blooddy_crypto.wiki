@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto.image`
 Name | `final class JPEGEncoder`
-Inheritance| `JPEGEncoder` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `JPEGEncoder` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
@@ -54,5 +54,5 @@ Events
 ------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEven]] | Dispatched when fault.
