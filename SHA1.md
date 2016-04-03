@@ -4,7 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto`
 Name | `final class SHA1`
-Inheritance| `SHA1` → `Process` → `EventDispatcher` → `Object`
+Inheritance| `SHA1` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
@@ -57,5 +57,5 @@ Events
 --------------
 Name | Type | Description
 :--- | :--- | :---
-`complete` | `ProcessEvent` | Dispatched when success.
-`error` | `ProcessEvent` | Dispatched when fault.
+`complete` | [[ProcessEvent]] | Dispatched when success.
+`error` | [[ProcessEvent]] | Dispatched when fault.
