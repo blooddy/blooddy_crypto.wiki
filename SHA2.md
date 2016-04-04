@@ -5,6 +5,7 @@ Name | Value
 Package	| `by.blooddy.crypto`
 Name | `abstract class SHA2`
 Inheritance| `SHA2` → [[Process]] → `EventDispatcher` → `Object`
+Subclasses | [[SHA224]], [[SHA256]]
 
 Methods
 --------------
