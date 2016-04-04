@@ -19,7 +19,7 @@ var result:ByteArray = PNG24Encoder.encode( bytes, 100, 100, PNGFilter.NONE );
 import by.blooddy.crypto.PNG24Encoder;
 import by.blooddy.crypto.events.ProcessEvent;
 
-var png:PNGEncoder = new PNG24Encoder();
+var png:PNG24Encoder = new PNG24Encoder();
 png.encode( bytes, 100, 100, PNGFilter.NONE );
 png.addEventListener( ProcessEvent.COMPLETE, function(event:ProcessEvent):void {
 	var result:ByteArray = event.data;
