@@ -13,7 +13,7 @@ Examples
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.PNGEncoder;
-var result:ByteArray = PNGEncoder.encode( bytes );
+var result:ByteArray = PNGEncoder.encode( bytes, 100, 100, PNGFilter.NONE );
 ```
 ###### Async
 ```actionscript
