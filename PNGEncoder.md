@@ -5,6 +5,7 @@ Name | Value
 Package	| `by.blooddy.crypto.image`
 Name | `abstract class PNGEncoder`
 Inheritance| `PNGEncoder` → [[Process]] → `EventDispatcher` → `Object`
+Subclasses | [[PNG24Encoder]], [[PNG8Encoder]]
 
 Examples
 --------
