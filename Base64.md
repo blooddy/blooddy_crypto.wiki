@@ -43,7 +43,7 @@ Constructor
 --------------
 Name | Description
 :--- | :---
-`function Base64()` | Creates a `Base64` object.
+`Base64()` | Creates a `Base64` object.
 
 Methods
 --------------
