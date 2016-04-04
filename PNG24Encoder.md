@@ -8,7 +8,6 @@ Inheritance| `PNG24Encoder` → [[PNGEncoder]] → [[Process]] → `EventDispatc
 
 Examples
 --------
-
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.PNG24Encoder;
@@ -39,18 +38,17 @@ Name | Description
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, filter:uint=0):ByteArray` | Creates a PNG-encoded byte sequence from the specified `ByteArray`.
 
 Constructor
---------------
+-----------
 Name | Description
 :--- | :---
-`function PNG24Encoder()` | Creates a `PNG24Encoder` object.
+`PNG24Encoder()` | Creates a `PNG24Encoder` object.
 
 Methods
---------------
+-------
 Name | Description
 :--- | :---
 `encode(image:BitmapData, filter:uint=0):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `BitmapData`. Dispatched sequence of bytes in `ProcessEvent`.
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, filter:uint=0):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `ByteArray`. Dispatched sequence of bytes in `ProcessEvent`.
-`ProcessEvent`.
 
 Events
 ------
