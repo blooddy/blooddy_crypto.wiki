@@ -4,6 +4,7 @@ Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto.image.palette`
 Name | `interface IPalette`
+Implementors | [[MedianCutPalette]], [[LevelsPalette]]
 
 Properties
 ----------
