@@ -11,7 +11,7 @@ Examples
 
 ###### Sync
 ```actionscript
-import by.blooddy.crypto.Base64;
+import by.blooddy.crypto.JPEGEncoder;
 var result:ByteArray = JPEGEncoder.encode( bytes );
 ```
 ###### Async
