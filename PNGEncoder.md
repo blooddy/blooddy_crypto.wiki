@@ -1,4 +1,4 @@
-Encodes image data using [PNG](https://en.wikipedia.org/wiki/JPEG) compression algorithm. This class may use different compression techniques provided in [[PNG8Encoder]] and [[PNG24Encoder]].
+Encodes image data using [PNG](https://en.wikipedia.org/wiki/PNG) compression algorithm. This class may use different compression techniques provided in [[PNG8Encoder]] and [[PNG24Encoder]].
 
 Name | Value
 :--- | :---
