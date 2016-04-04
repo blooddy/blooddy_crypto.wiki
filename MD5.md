@@ -43,7 +43,7 @@ Constructor
 --------------
 Name | Description
 :--- | :---
-`function MD5()` | Creates a `MD5` object.
+`MD5()` | Creates a `MD5` object.
 
 Methods
 --------------
