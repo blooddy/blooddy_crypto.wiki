@@ -13,8 +13,6 @@ Checksum
 Image
 -----
 * [[PNGEncoder]]
-* [[PNG8Encoder]]
-* [[PNG24Encoder]]
 * [[JPEGEncoder]]
 
 Serialization
