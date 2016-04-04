@@ -1,4 +1,4 @@
-Encodes image data using [PNG-24](https://en.wikipedia.org/wiki/JPEG) compression algorithm.
+Encodes image data using [PNG-24](https://en.wikipedia.org/wiki/PNG) compression algorithm.
 
 Name | Value
 :--- | :---
