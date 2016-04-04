@@ -13,7 +13,6 @@ Checksum
 Image
 -----
 * Palette
-  * [[IPalette]]
   * [[MedianCutPalette]]
   * [[LevelsPalette]]
 * [[PNGEncoder]]
