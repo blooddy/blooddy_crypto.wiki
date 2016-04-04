@@ -18,10 +18,11 @@ var result:ByteArray = PNGEncoder.encode( bytes );
 ###### Async
 ```actionscript
 import by.blooddy.crypto.PNGEncoder;
+import by.blooddy.crypto.PNGFilter;
 import by.blooddy.crypto.events.ProcessEvent;
 
 var png:PNGEncoder = new PNGEncoder();
-png.encode( bytes );
+png.encode( bytes, 100, 100, PNGFilter.NONE );
 png.addEventListener( ProcessEvent.COMPLETE, function(event:ProcessEvent):void {
 	var result:ByteArray = event.data;
 	trace( result ); // async result
