@@ -10,7 +10,7 @@ Constructor
 -----------
 Name | Description
 :--- | :---
-`MedianCutPalette(image:BitmapData, maxColors:uint=256)` | Creates a MedianCutPalette object.
+`MedianCutPalette(image:BitmapData, maxColors:uint=256)` | Creates a `MedianCutPalette` object.
 
 Properties
 ----------
