@@ -55,4 +55,4 @@ Events
 Name | Type | Description
 :--- | :--- | :---
 `complete` | [[ProcessEvent]] | Dispatched when success.
-`error` | [[ProcessEven]] | Dispatched when fault.
+`error` | [[ProcessEvent]] | Dispatched when fault.
