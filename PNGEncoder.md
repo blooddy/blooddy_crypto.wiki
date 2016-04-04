@@ -37,7 +37,7 @@ Static Methods
 Name | Description
 :--- | :---
 `encode(image:BitmapData, filter:uint=0):ByteArray` | Creates a PNG-encoded byte sequence from the specified `BitmapData`. Used `BitmapData.encode()`, if posible.
-`encodeBytes(bytes:ByteArray, width:uint, height:uint, quality:uint=60):ByteArray` | Creates a PNG-encoded byte sequence from the specified `ByteArray`.
+`encodeBytes(bytes:ByteArray, width:uint, height:uint, filter:uint=0):ByteArray` | Creates a PNG-encoded byte sequence from the specified `ByteArray`.
 
 --------------
 Name | Description
@@ -48,8 +48,8 @@ Methods
 --------------
 Name | Description
 :--- | :---
-`encode(image:BitmapData, quality:uint=60):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `BitmapData`. Dispatched sequence of bytes in `ProcessEvent`.
-`encodeBytes(bytes:ByteArray, width:uint, height:uint, quality:uint=60):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `ByteArray`. Dispatched sequence of bytes in `ProcessEvent`.
+`encode(image:BitmapData, filter:uint=0):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `BitmapData`. Dispatched sequence of bytes in `ProcessEvent`.
+`encodeBytes(bytes:ByteArray, width:uint, height:uint, filter:uint=0):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `ByteArray`. Dispatched sequence of bytes in `ProcessEvent`.
 `ProcessEvent`.
 
 Events
