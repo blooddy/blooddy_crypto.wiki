@@ -8,7 +8,6 @@ Inheritance| `CRC32` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
-
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.CRC32;
@@ -39,20 +38,20 @@ Name | Description
 `hashBytes(bytes:ByteArray):uint` | Performs checksum algorithm on a `ByteArray`. Return a `uint` containing the checksum value of `bytes`.
 
 Constructor
---------------
+-----------
 Name | Description
 :--- | :---
-`function CRC32()` | Creates a `CRC32` object.
+`CRC32()` | Creates a `CRC32` object.
 
 Methods
---------------
+-------
 Name | Description
 :--- | :---
 `hash(str:String):void` | Asynchronously performs checksum algorithm on a `String`. Dispatched `uint` result in `ProcessEvent`.
 `hashBytes(bytes:ByteArray):void` | Asynchronously performs checksum algorithm on a `ByteArray`. Dispatched `uint` result in `ProcessEvent`.
 
 Events
---------------
+------
 Name | Type | Description
 :--- | :--- | :---
 `complete` | [[ProcessEvent]] | Dispatched when success.
