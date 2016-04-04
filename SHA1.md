@@ -43,7 +43,7 @@ Constructor
 --------------
 Name | Description
 :--- | :---
-`function SHA1()` | Creates a `SHA1` object.
+`SHA1()` | Creates a `SHA1` object.
 
 Methods
 --------------
