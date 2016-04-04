@@ -10,8 +10,8 @@ Static properties
 -----------------
 Name | Description
 :--- | :---
-`const COMPLETE:String` | The `ProcessEvent.COMPLETE` constant defines the value of the type property of a `complete` event object.
-`const ERROR:String` | The `ProcessEvent.ERROR` constant defines the value of the type property of a `error` event object.
+`COMPLETE:String` | The `ProcessEvent.COMPLETE` constant defines the value of the type property of a `complete` event object.
+`ERROR:String` | The `ProcessEvent.ERROR` constant defines the value of the type property of a `error` event object.
 
 Static Methods
 --------------
