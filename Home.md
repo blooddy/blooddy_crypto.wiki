@@ -7,3 +7,23 @@
 Description
 -----------
 This library contains [[MD5]], [[SHA-1|SHA1]], [[SHA-224|SHA224]], [[SHA-256|SHA256]], [[Base64]], [[CRC-32|CRC32]] algorithms, [[JSON]] encoder & decoder as well as [[PNG|PNGEncoder]] and [[JPEG|JPEGEncoder]] encoders.
+
+Reference
+---------
+* **Hashsum**
+  * [[MD5]]
+  * [[SHA1]]
+  * [[SHA224]]
+  * [[SHA256]]
+* **Checksum**
+  * [[CRC32]]
+  * [[Adler32]]
+* **Image**
+  * **Palette**
+    * [[MedianCutPalette]]
+    * [[LevelsPalette]]
+  * [[PNGEncoder]]
+  * [[JPEGEncoder]]
+*  **Serialization**
+  * [[JSON]]
+* [[Base64]]
