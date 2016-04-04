@@ -8,7 +8,6 @@ Inheritance| `PNG8Encoder` → [[PNGEncoder]] → [[Process]] → `EventDispatch
 
 Examples
 --------
-
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.PNG8Encoder;
@@ -39,13 +38,13 @@ Name | Description
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, filter:uint=0, palette:IPalette=null):ByteArray` | Creates a PNG-encoded byte sequence from the specified `ByteArray`.
 
 Constructor
---------------
+-----------
 Name | Description
 :--- | :---
-`function PNG8Encoder()` | Creates a `PNG8Encoder` object.
+`PNG8Encoder()` | Creates a `PNG8Encoder` object.
 
 Methods
---------------
+-------
 Name | Description
 :--- | :---
 `encode(image:BitmapData, filter:uint=0):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `BitmapData`. Dispatched sequence of bytes in `ProcessEvent`.
