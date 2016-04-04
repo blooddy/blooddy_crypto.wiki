@@ -3,7 +3,7 @@ Encodes image data using [PNG](https://en.wikipedia.org/wiki/JPEG) compression a
 Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto.image`
-Name | `abstract class PNGEncoder`
+Name | `class PNGEncoder`
 Inheritance| `PNGEncoder` → [[Process]] → `EventDispatcher` → `Object`
 Subclasses | [[PNG24Encoder]], [[PNG8Encoder]]
 
