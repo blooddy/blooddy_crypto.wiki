@@ -12,7 +12,7 @@ Examples
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.PNG24Encoder;
-var result:ByteArray = PNG24Encoder.encode( bytes );
+var result:ByteArray = PNG24Encoder.encode( bytes, 100, 100, PNGFilter.NONE );
 ```
 ###### Async
 ```actionscript
@@ -20,7 +20,7 @@ import by.blooddy.crypto.PNG24Encoder;
 import by.blooddy.crypto.events.ProcessEvent;
 
 var png:PNGEncoder = new PNG24Encoder();
-png.encode( bytes );
+png.encode( bytes, 100, 100, PNGFilter.NONE );
 png.addEventListener( ProcessEvent.COMPLETE, function(event:ProcessEvent):void {
 	var result:ByteArray = event.data;
 	trace( result ); // async result
