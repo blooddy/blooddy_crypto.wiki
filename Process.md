@@ -1,4 +1,4 @@
-The class for asynchronous algorithms working.
+The `Process` class for asynchronous algorithms working.
 
 Name | Value
 :--- | :---
