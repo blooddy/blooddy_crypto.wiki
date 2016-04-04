@@ -40,6 +40,7 @@ Name | Description
 `encode(image:BitmapData, filter:uint=0):ByteArray` | Creates a PNG-encoded byte sequence from the specified `BitmapData`. Used `BitmapData.encode()`, if posible.
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, filter:uint=0):ByteArray` | Creates a PNG-encoded byte sequence from the specified `ByteArray`.
 
+Constructor
 --------------
 Name | Description
 :--- | :---
