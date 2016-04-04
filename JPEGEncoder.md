@@ -8,7 +8,6 @@ Inheritance| `JPEGEncoder` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
-
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.JPEGEncoder;
@@ -39,13 +38,13 @@ Name | Description
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, quality:uint=60):ByteArray` | Creates a JPEG image from the specified `ByteArray`.
 
 Constructor
---------------
+-----------
 Name | Description
 :--- | :---
-`function JPEGEncoder()` | Creates a `JPEGEncoder` object.
+`JPEGEncoder()` | Creates a `JPEGEncoder` object.
 
 Methods
---------------
+-------
 Name | Description
 :--- | :---
 `encode(image:BitmapData, quality:uint=60):ByteArray` | Asynchronously creates a JPEG image from the specified `BitmapData`. Dispatched sequence of bytes in `ProcessEvent`.
