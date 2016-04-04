@@ -8,7 +8,6 @@ Inheritance| `JSON` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
-
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.serialization.JSON;
@@ -39,20 +38,20 @@ Name | Description
 `parse(value:String):*` | Accepts a JSON-formatted String and returns an ActionScript Object that represents that value. Used native <code>JSON.parse</code>, if possible.
 
 Constructor
---------------
+-----------
 Name | Description
 :--- | :---
-`function JSON()` | Creates a `JSON` object.
+`JSON()` | Creates a `JSON` object.
 
 Methods
---------------
+-------
 Name | Description
 :--- | :---
 `stringify(value:*):void` | Asynchronously returns a <code>String</code>, in JSON format, that represents an ActionScript value. Dispatched JSON string in <code>ProcessEvent</code>.
 `parse(value:String):void` | Asynchronously accepts a JSON-formatted String and returns an ActionScript Object that represents that value. Dispatched ActionScript Object in <code>ProcessEvent</code>.value.
 
 Events
---------------
+------
 Name | Type | Description
 :--- | :--- | :---
 `complete` | [[ProcessEvent]] | Dispatched when success.
