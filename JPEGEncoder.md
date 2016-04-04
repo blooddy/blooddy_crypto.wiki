@@ -38,6 +38,7 @@ Name | Description
 `encode(image:BitmapData, quality:uint=60):ByteArray` | Creates a JPEG image from the specified `BitmapData`. Used `BitmapData.encode()`, if posible.
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, quality:uint=60):ByteArray` | Creates a JPEG image from the specified `ByteArray`.
 
+Constructor
 --------------
 Name | Description
 :--- | :---
