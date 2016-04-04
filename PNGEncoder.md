@@ -9,7 +9,6 @@ Subclasses | [[PNG24Encoder]], [[PNG8Encoder]]
 
 Examples
 --------
-
 ###### Sync
 ```actionscript
 import by.blooddy.crypto.PNGEncoder;
@@ -41,13 +40,13 @@ Name | Description
 `encodeBytes(bytes:ByteArray, width:uint, height:uint, filter:uint=0):ByteArray` | Creates a PNG-encoded byte sequence from the specified `ByteArray`.
 
 Constructor
---------------
+-----------
 Name | Description
 :--- | :---
-`function PNGEncoder()` | Creates a `PNGEncoder` object.
+`PNGEncoder()` | Creates a `PNGEncoder` object.
 
 Methods
---------------
+-------
 Name | Description
 :--- | :---
 `encode(image:BitmapData, filter:uint=0):ByteArray` | Asynchronously creates a PNG-encoded byte sequence from the specified `BitmapData`. Dispatched sequence of bytes in `ProcessEvent`.
