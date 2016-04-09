@@ -3,7 +3,7 @@
 [![Last Release](https://img.shields.io/github/release/blooddy/blooddy_crypto.svg?label=version)](https://github.com/blooddy/blooddy_crypto/releases)
 [![Licence](https://img.shields.io/github/license/blooddy/blooddy_crypto.svg)](LICENSE.md)
 
-**blooddy_crypto** is a ActionScript library for processing binary data.
+**blooddy_crypto** is a ActionScript 3 library for processing binary data.
 
 Description
 -----------
