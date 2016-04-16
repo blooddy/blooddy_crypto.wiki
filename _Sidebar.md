@@ -2,8 +2,9 @@ Hashsum
 -------
 * [[MD5]]
 * [[SHA1]]
-* [[SHA224]]
-* [[SHA256]]
+* SHA2
+  * [[SHA224]]
+  * [[SHA256]]
 
 Checksum
 --------
