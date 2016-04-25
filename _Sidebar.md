@@ -21,7 +21,7 @@ Image
 
 Serialization
 -------------
-* [[JSON]]
+* [[JSONer]]
 
 [[Base64]]
 ----------
