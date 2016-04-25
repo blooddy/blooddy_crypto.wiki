@@ -5,7 +5,7 @@ Name | Value
 Package	| `by.blooddy.crypto.process`
 Name | `abstract class Process`
 Inheritance| `Process` → `EventDispatcher` → `Object`
-Subclasses | [[Base64]], [[MD5]], [[SHA1]], [[SHA2]], [[CRC32]], [[Adler32]], [[JSON]], [[PNGEncoder]], [[JPEGEncoder]]
+Subclasses | [[Base64]], [[MD5]], [[SHA1]], [[SHA2]], [[CRC32]], [[Adler32]], [[JSONer]], [[PNGEncoder]], [[JPEGEncoder]]
 
 Events
 ------
