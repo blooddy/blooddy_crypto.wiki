@@ -1,24 +1,24 @@
-The `JSON` class lets applications import and export data using JavaScript Object Notation ([JSON](http://en.wikipedia.org/wiki/JSON)) format.
+The `JSONer` class lets applications import and export data using JavaScript Object Notation ([JSON](http://en.wikipedia.org/wiki/JSON)) format.
 
 Name | Value
 :--- | :---
 Package	| `by.blooddy.crypto.serialization`
-Name | `final class JSON`
-Inheritance| `JSON` → [[Process]] → `EventDispatcher` → `Object`
+Name | `final class JSONer`
+Inheritance| `JSONer` → [[Process]] → `EventDispatcher` → `Object`
 
 Examples
 --------
 ###### Sync
 ```actionscript
-import by.blooddy.crypto.serialization.JSON;
-var result:Object = JSON.parse( '{o:0}' );
+import by.blooddy.crypto.serialization.JSONer;
+var result:Object = JSONer.parse( '{o:0}' );
 ```
 ###### Async
 ```actionscript
-import by.blooddy.crypto.serialization.JSON;
+import by.blooddy.crypto.serialization.JSONer;
 import by.blooddy.crypto.events.ProcessEvent;
 
-var json:JSON = new JSON();
+var json:JSONer = new JSONer();
 json.parse( '{o:0}' );
 json.addEventListener( ProcessEvent.COMPLETE, function(event:ProcessEvent):void {
 	var Object = event.data;
