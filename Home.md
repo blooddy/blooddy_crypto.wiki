@@ -28,5 +28,5 @@ Reference
   * [[PNGEncoder]]
   * [[JPEGEncoder]]
 *  **Serialization**
-  * [[JSON]]
+  * [[JSONer]]
 * [[Base64]]
